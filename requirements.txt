@@ -1,0 +1,5 @@
+tensorflow
+flwr
+numpy
+opencv-python
+scikit-learn
